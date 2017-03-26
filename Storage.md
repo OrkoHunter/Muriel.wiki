@@ -1,11 +1,4 @@
 
-// global.json
-```js
-{
-    in_usage: []  // Array of hash values of directories in use
-    global_times_played: 0  // How many hours of videos played using the app
-}
-```
 
 // \<hash\>.json
 ```js
