@@ -1,10 +1,15 @@
+
+// global.json
 ```js
-in_usage: []  // Array of hash values of directories in use
-global_times_played: 0  // How many hours of videos played using the app
+{
+    in_usage: []  // Array of hash values of directories in use
+    global_times_played: 0  // How many hours of videos played using the app
+}
 ```
 
+// \<hash\>.json
 ```js
-<hash>: {  // Series specific data
+{  // Series specific data
     name: '',
     root_dir: '',
     no_of_episodes: 0,
