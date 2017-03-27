@@ -12,6 +12,5 @@
         ...
     },
     last_watched_index: 0
-    date_added: '',
-    hours_watched: ''
+    date_added: ''
 }
